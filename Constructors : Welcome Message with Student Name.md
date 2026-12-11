@@ -30,9 +30,9 @@ student.show()
 
 ## 📤 Sample Output
 ```text
-Enter student name: Saran
+Enter student name: Niran
 This is non-parameterized constructor
-Welcome Saran
+Welcome Niran
 ```
 
 ## ✅ Result
